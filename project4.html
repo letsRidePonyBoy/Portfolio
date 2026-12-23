@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sleep Sensor Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>body{margin:0}a{color:#565C63;text-decoration:none}a:hover{color:#14171A}a:focus-visible{outline:2px solid #14171A;outline-offset:3px}html{scroll-behavior:smooth}</style>
+</head>
+<body>
+
+
+<div id="top" style="width: 100%; box-sizing: border-box; background: #FAFAF7; color: #14171A; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column">
+
+<header style="border-bottom: 1px solid #E3E4DE">
+<div style="max-width: 1120px; margin: 0 auto; padding: 12px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #14171A">Tom Goldberg</a>
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 600">← All projects</a>
+</div>
+</header>
+
+<main>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 64px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1D4ED8">Circuits Design</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em">Sleep Sensor</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.5; color: #565C63">A sensor framework for detecting driver alertness.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; margin-top: 8px; padding: 16px 0; border-top: 1px solid #E3E4DE; border-bottom: 1px solid #E3E4DE">
+<div style="flex: 1 1 160px; min-width: 0">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #565C63">Role</div>
+<div style="font-size: 15px">Team member</div>
+</div>
+<div style="flex: 1 1 160px; min-width: 0">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #565C63">Team</div>
+<div style="font-size: 15px">Team of 3</div>
+</div>
+<div style="flex: 1 1 160px; min-width: 0">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #565C63">Timeline</div>
+<div style="font-size: 15px">March 2026 – April 2026</div>
+</div>
+<div style="flex: 1 1 100%; min-width: 0">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #565C63">Tools</div>
+<div style="font-size: 15px">TinkerCAD, circuit troubleshooting, oscilloscope</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 0; box-sizing: border-box">
+<img alt="Sleep Sensor project photo" src="images/sleep-hero.png" style="width: 100%; aspect-ratio: 2 / 1; border-radius: 12px; display: block; min-width: 0; object-fit: cover">
+</section>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.01em">The problem</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #33383D">The device is meant to monitor drivers and make sure they are fully awake and aware while on the road. A proactive early-warning system for people at significant risk of falling asleep at the wheel could significantly reduce the rate of accidents.</p>
+</section>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.01em">Our approach</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #33383D">We used two biometric data sources, neck tension and eyelid movement, to infer whether the user was awake or asleep. Neck tension is measured with a flex sensor. Eyelid muscle activity is measured with electrodes placed around the eyes, which record changes in the eyelid muscle potential.</p>
+</section>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.01em">Build and testing</h2>
+<h3 style="margin: 8px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3">The electrodes</h3>
+<ul style="margin: 0; padding-left: 22px; font-size: 18px; line-height: 1.75; color: #33383D">
+<li>An electrode is a conductor that converts the body's ionic current into an electrical current that a circuit can measure.</li>
+<li>Input: the individual electrical potentials at two locations on the face, above and below the eye.</li>
+<li>Output: the difference between the two potentials, relative to ground (the wrist).</li>
+<li>Calibration: we compared baseline voltages with the voltage when opening and closing the eyes.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3">The flex sensor</h3>
+<ul style="margin: 0; padding-left: 22px; font-size: 18px; line-height: 1.75; color: #33383D">
+<li>A flex sensor is a variable resistor that changes resistance when bent: low resistance when straight, high resistance when bent.</li>
+<li>Input: the source voltage.</li>
+<li>Output: the voltage across the sensor.</li>
+<li>Calibration: we compared baseline voltages with the voltage when bending and straightening the neck.</li>
+</ul>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 0; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<figure style="flex: 1 1 280px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 8px">
+<img alt="Processing circuit diagram" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; display: block; min-width: 0; object-fit: contain" src="images/sleep-circuit.png">
+<figcaption style="font-size: 14px; color: #565C63">Processing circuit diagram</figcaption>
+</figure>
+<figure style="flex: 1 1 280px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 8px">
+<img alt="Completed breadboard" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; display: block; min-width: 0; object-fit: cover" src="images/sleep-breadboard.png">
+<figcaption style="font-size: 14px; color: #565C63">Completed breadboard</figcaption>
+</figure>
+</div>
+</section>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.01em">Results</h2>
+<div style="padding: 24px; background: #EEF1F6; border-radius: 12px">
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #1F2A44">The prototype successfully detected changes in neck tension and eyelid movement, such as blinking or twitching.</p>
+</div>
+<figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px">
+<img alt="Graphs of sensor outputs: neck tension (top) and eye movement (bottom)" src="images/sleep-output-graph.png" width="752" height="452" style="width: 100%; height: auto; aspect-ratio: 752 / 452; object-fit: cover; border-radius: 12px; display: block">
+<figcaption style="font-size: 14px; color: #565C63">Sensor outputs. The top graph shows neck tension, which drops at the “sleep” event. The bottom graph shows eye movement, with spikes marking blinks.</figcaption>
+</figure>
+</section>
+
+<section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; letter-spacing: -0.01em">What I learned</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #33383D">This project did not go smoothly. Our initial idea failed because of problems with the electrodes and a dysfunctional IR sensor. Our second project ran into trouble as well: an op-amp was cooked and a breadboard melted. Other faulty components, including a faulty op-amp, caused further delays.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #33383D">We didn’t get the prototype working until the last day of the project. Many of the delays came from faulty equipment or incorrect wiring, which more testing during the process could have caught. Rigorous testing and adjustment were crucial.</p>
+</section>
+
+<section style="margin-top: 72px; border-top: 1px solid #E3E4DE">
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #1D4ED8">← All projects</a>
+</div>
+</section>
+
+</main>
+
+<footer style="background: #14171A; color: #FAFAF7">
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px">
+<p style="margin: 0; font-size: 13px; color: #C9CCD1">© 2026 Tom Goldberg</p>
+<a href="mailto:tomgoldberg8236@gmail.com" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #FAFAF7">tomgoldberg8236@gmail.com</a>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
